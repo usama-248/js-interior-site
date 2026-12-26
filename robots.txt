@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://usama-248.github.io/js-interior-site/sitemap.xml
